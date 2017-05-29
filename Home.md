@@ -23,7 +23,15 @@ Only use this project if the following is true:
 
 ## Usage
 
-**To do**
+### Prerequisites
+
+ * Git installed and available on the path
+ * MkDocs installed and available on the path
+ * MkDocs version 0.12+ (the version auto-detects .md file and no longer requires the `pages: ...` node in `mkdocs.yml`.
+
+### Commands
+
+**To do** For now: see the tests.
 
 ## References
 
