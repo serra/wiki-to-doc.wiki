@@ -23,6 +23,8 @@ Only use this project if the following is true:
 
 ## Usage
 
+Please note that wiki-to-doc uses `~/wiki-to-doc/` as a working directory for both cloning wikis as well as collecting output.
+
 ### Prerequisites
 
  * Git installed and available on the path
