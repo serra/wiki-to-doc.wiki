@@ -1,0 +1,31 @@
+Welcome to the wiki-to-doc wiki!
+
+## Goal
+
+Provide an easy way to create an offline, distributable version of a Github wiki.
+
+## Background
+
+Many projects provide their documentation as a Github wiki.
+A Github wiki is a great, quick, accessible way to document your project.
+
+It has the following downsides:
+
+ * The wiki may no longer be available on Github by reasons out of your control.
+ * You may not be able access the documentation because you do not have an internet connection.
+
+## Alternative approaches
+
+Only use this project if the following is true:
+
+ * you need offline access to the documentation in question
+ * a simple git clone of the github wiki is not sufficient for your purposes
+
+## Usage
+
+ 
+
+
+
+
+
