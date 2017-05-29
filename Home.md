@@ -27,7 +27,7 @@ Only use this project if the following is true:
 
  * Git installed and available on the path
  * MkDocs installed and available on the path
- * MkDocs version 0.12+ (the version auto-detects .md file and no longer requires the `pages: ...` node in `mkdocs.yml`.
+ * MkDocs version 0.12+ (the version auto-detects .md file and no longer requires the `pages: ...` node in `mkdocs.yml`).
 
 ### Commands
 
