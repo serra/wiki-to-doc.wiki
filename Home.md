@@ -23,7 +23,16 @@ Only use this project if the following is true:
 
 ## Usage
 
- 
+**To do**
+
+## References
+
+ * [embeddedlog]
+ * [build_docs.py], by [@carlosperate]
+
+ [@carlosperate]: https://github.com/carlosperate
+ [build_docs.py]: https://github.com/carlosperate/ardublockly/blob/d68bce4651fa23a63666b558d7cd4be5336067d5/package/build_docs.py
+ [embeddedlog]: https://www.embeddedlog.com/static-docs-from-github-wiki.html 
 
 
 
