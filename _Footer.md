@@ -1,1 +1,1 @@
-wiki-to-doc foote
+wiki-to-doc footer
