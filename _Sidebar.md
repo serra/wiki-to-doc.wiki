@@ -1,3 +1,3 @@
 ### Side bar
 
-[Home](Home.md)
+[Home](Home)
