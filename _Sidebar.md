@@ -1,3 +1,4 @@
 ### Side bar
 
-[Home](Home)
+ * [Home](Home)
+ * [Another page](Another page)
